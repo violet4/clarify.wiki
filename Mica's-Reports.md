@@ -9,13 +9,14 @@ Week 1
 2018-04-13 7:18am - 7:58am
 1. watch Elm FRP presentation video https://www.youtube.com/watch?v=Agu6jipKfYw
 
-2018-04-11 6:55 PM - 6:59 PM: updated repository wiki with report pages  
+2018-04-11 6:55 PM - 6:59 PM
+1. updated repository wiki with report pages  
 1. installed Elm packages 
 1. read code of TodoMVC implemented in Elm  
 
 2018-04-06 ? - ?
 1. build conceptual designs of Clarify app
 
-Comments:   
-Total hours this week: 1.9+
+Comments:  
+Total hours this week: 1.9+  
 Total hours on project:  1.9+
