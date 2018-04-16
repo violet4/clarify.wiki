@@ -1,3 +1,11 @@
+Week 2
+======
+Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
+
+Comments:  
+Total hours this week: 1.9+  
+Total hours on project:  1.9+
+
 Week 1  
 ======  
 2018-04-15 5:10 PM - 6:21pm
@@ -14,9 +22,9 @@ Week 1
 1. installed Elm packages 
 1. read code of TodoMVC implemented in Elm  
 
-2018-04-06 ? - ?
+2018-04-06 ? - ? (20+ minutes)
 1. build conceptual designs of Clarify app
 
 Comments:  
-Total hours this week: 1.9+  
-Total hours on project:  1.9+
+Total hours this week: 2.2+  
+Total hours on project:  2.2+
