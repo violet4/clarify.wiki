@@ -1,10 +1,24 @@
+Project requirements page (including report template): http://horstmann.com/sjsu/spring2018/cs152/project/index.html
+
+Incomplete tasks (from project requirements page):
+* Put all documentation in the Github/BitBucket Wiki
+* Each team is prepared to give a brief progress on April 30, with every member present.
+* There is a build script that builds the program.
+* All code must build on my machine (and on every team member's machine).
+* Your final presentation is in your Git repo, in HTML. Use an HTML slide generator—not PowerPoint or Word.
+
 Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-16 7:44 AM - 8:08 AM (24min)
+1. grab incomplete project requirements
+1. commit/push code
+1. update report page
+
 Comments:  
-Total hours this week: 1.9+  
-Total hours on project:  1.9+
+Total hours this week: 0.4  
+Total hours on project:  2.6+
 
 Week 1  
 ======  
