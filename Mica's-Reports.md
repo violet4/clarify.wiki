@@ -7,9 +7,14 @@ Incomplete tasks (from project requirements page):
 * All code must build on my machine (and on every team member's machine).
 * Your final presentation is in your Git repo, in HTML. Use an HTML slide generator—not PowerPoint or Word.
 
+Developing using the Elm language plugin in IntelliJ, and the default built-in elm-reactor for rendering. (I remembered seeing a website that could show code in the left side and render in the right side, which is common, but that particular one could also do code completion. I couldn't seem to find that website again.)
+
 Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
+
+2018-04-20 4:57 PM - 5:54pm (57min)
+1. trying to figure out how to do basic things with elm (bind key-press events with functions in a textbox)
 
 2018-04-16 7:44 AM - 8:08 AM (24min)
 1. grab incomplete project requirements
