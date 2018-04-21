@@ -5,9 +5,9 @@ Incomplete tasks (from project requirements page):
 * Each team is prepared to give a brief progress on April 30, with every member present.
 * There is a build script that builds the program.
 * All code must build on my machine (and on every team member's machine).
-* Your final presentation is in your Git repo, in HTML. Use an HTML slide generator—not PowerPoint or Word.
+* Your final presentation is in your Git repo, in HTML. Use an HTML slide generator—not PowerPoint or Word. (can search google for something like "html slide deck". Professor Horstmann said he uses Slidy (https://www.w3.org/Talks/Tools/Slidy2))
 
-Developing using the Elm language plugin in IntelliJ, and the default built-in elm-reactor for rendering. (I remembered seeing a website that could show code in the left side and render in the right side, which is common, but that particular one could also do code completion. I couldn't seem to find that website again.)
+Developing using the Elm language plugin in IntelliJ, and the default built-in **elm-reactor** command for rendering.
 
 Week 2
 ======
