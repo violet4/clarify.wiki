@@ -12,6 +12,8 @@ Developing using the Elm language plugin in IntelliJ, and the default built-in e
 Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
+2018-04-20 8:05pm - 8:18 PM (13min)
+1. added Counter.elm from https://guide.elm-lang.org/architecture/user_input/buttons.html and commented it thoroughly so hopefully my teammates could get through learning the parts of the language more quickly
 
 2018-04-20 6:32 PM - 8:03pm (91min)
 1. learn about elm types
