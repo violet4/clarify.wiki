@@ -12,14 +12,22 @@ Developing using the Elm language plugin in IntelliJ, and the default built-in e
 Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
-2018-04-20 8:05pm - 8:18 PM (13min)
+
+2018-04-21 8:32 AM - 9:54 AM (82min)
+1. start developing the model - life goals, priorities, tasks, subtasks
+1. make a model instance with default values for demonstrative purposes
+1. create the default boring text-only view
+1. create navigation links that don't go anywhere yet
+1. update README with instructions on how to run the project
+
+2018-04-20 8:05 PM - 8:18 PM (13min)
 1. added Counter.elm from https://guide.elm-lang.org/architecture/user_input/buttons.html and commented it thoroughly so hopefully my teammates could get through learning the parts of the language more quickly
 
-2018-04-20 6:32 PM - 8:03pm (91min)
+2018-04-20 6:32 PM - 8:03 PM (91min)
 1. learn about elm types
 1. learn how to build a simple elm page from scratch
 
-2018-04-20 4:57 PM - 5:54pm (57min)
+2018-04-20 4:57 PM - 5:54 PM (57min)
 1. trying to figure out how to do basic things with elm (bind key-press events with functions in a textbox)
 
 2018-04-16 7:44 AM - 8:08 AM (24min)
@@ -28,18 +36,18 @@ Current progress on elm introduction: https://guide.elm-lang.org/architecture/us
 1. update report page
 
 Comments:  
-Total hours this week: 0.4  
-Total hours on project:  2.6+
+Total hours this week:  4.45
+Total hours on project:  6.65+
 
 Week 1  
 ======  
-2018-04-15 5:10 PM - 6:21pm
+2018-04-15 5:10 PM - 6:21 PM
 1. install core and html packages
 1. set up project structure by recommendation of http://blog.jenkster.com/2016/04/how-i-structure-elm-apps.html
 1. walk through introduction elm tutorial https://guide.elm-lang.org/core_language.html
 1. create incomplete app based on the elm architecture posted at https://guide.elm-lang.org/architecture/
 
-2018-04-13 7:18am - 7:58am
+2018-04-13 7:18 AM - 7:58 AM
 1. watch Elm FRP presentation video https://www.youtube.com/watch?v=Agu6jipKfYw
 
 2018-04-11 6:55 PM - 6:59 PM
