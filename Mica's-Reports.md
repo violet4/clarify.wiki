@@ -27,7 +27,7 @@ Current progress on elm introduction: https://guide.elm-lang.org/architecture/us
 1. added Counter.elm from https://guide.elm-lang.org/architecture/user_input/buttons.html and commented it thoroughly so hopefully my teammates could get through learning the parts of the language more quickly
 
 2018-04-20 6:32 PM - 8:03 PM (91min)
-1. learn about elm types
+1. learn about elm types https://guide.elm-lang.org/types/type_aliases.html
 1. learn how to build a simple elm page from scratch
 
 2018-04-20 4:57 PM - 5:54 PM (57min)
