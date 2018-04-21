@@ -13,6 +13,10 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-20 6:32 PM - 8:03pm (91min)
+1. learn about elm types
+1. learn how to build a simple elm page from scratch
+
 2018-04-20 4:57 PM - 5:54pm (57min)
 1. trying to figure out how to do basic things with elm (bind key-press events with functions in a textbox)
 
