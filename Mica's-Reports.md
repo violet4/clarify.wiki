@@ -13,6 +13,9 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-21 9:56 AM - 10:49 AM (53min)
+1. search for website that I previously used that shows code in the left side and renders in the right side, and has code completion. unfortunately the site I was thinking of was for scala, not elm. http://scalafiddle.io/ but still awesome.
+
 2018-04-21 8:32 AM - 9:54 AM (82min)
 1. start developing the model - life goals, priorities, tasks, subtasks
 1. make a model instance with default values for demonstrative purposes
@@ -36,8 +39,8 @@ Current progress on elm introduction: https://guide.elm-lang.org/architecture/us
 1. update report page
 
 Comments:  
-Total hours this week:  4.45
-Total hours on project:  6.65+
+Total hours this week:  
+Total hours on project:  
 
 Week 1  
 ======  
