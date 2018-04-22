@@ -13,6 +13,12 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-22 9:58 AM - 10:26 AM (28min)
+1. started making slides for April 30th presentation
+1. added ability for url to reference specific page, and open that slide when reloading the page
+1. add introductory slide
+1. add slide with code regarding how to add and handle form submissions (syntax highlighting using https://github.com/google/code-prettify)
+
 2018-04-22 9:24 AM - 9:51 AM (27min)
 1. created my own version of html slides using html/jquery. references:
 * http://api.jquery.com/jquery.each/
