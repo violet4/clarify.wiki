@@ -14,7 +14,11 @@ Week 2
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
 2018-04-22 9:24 AM - 9:51 AM (27min)
-1. created my own version of html slides using html/jquery
+1. created my own version of html slides using html/jquery. references:
+* http://api.jquery.com/jquery.each/
+* https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_event_key_keycode2
+* https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_onkeydown_onkeyup
+* https://learn.jquery.com/using-jquery-core/document-ready/
 
 2018-04-22 7:17 AM - 9:16 AM (119min)
 1. implemented alternate version of Clarify
