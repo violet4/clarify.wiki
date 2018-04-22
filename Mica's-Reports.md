@@ -13,6 +13,9 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-22 9:24 AM - 9:51 AM (27min)
+1. created my own version of html slides using html/jquery
+
 2018-04-22 7:17 AM - 9:16 AM (119min)
 1. implemented alternate version of Clarify
 1. created today view and life goal view; for reference on how to submit a form, used https://stackoverflow.com/questions/36387409/how-to-submit-a-form-in-elm ; for reference on how to add input text areas, used http://elm-lang.org/examples/field
