@@ -13,6 +13,11 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-21 5:30 PM - 6:48 PM (78min)  
+meet with teammates on computer voice+screen sharing:  
+1. make design
+1. divvy up initial responsibilities
+
 2018-04-21 9:56 AM - 10:49 AM (53min)
 1. search for website that I previously used that shows code in the left side and renders in the right side, and has code completion. unfortunately the site I was thinking of was for scala, not elm. http://scalafiddle.io/ but still awesome.
 
