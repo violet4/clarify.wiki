@@ -13,6 +13,11 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-22 7:17 AM - 9:16 AM (119min)
+1. implemented alternate version of Clarify
+1. created today view and life goal view; for reference on how to submit a form, used https://stackoverflow.com/questions/36387409/how-to-submit-a-form-in-elm ; for reference on how to add input text areas, used http://elm-lang.org/examples/field
+1. added ability to create and delete life goals
+
 2018-04-21 7:31 PM - 7:47 PM (16min)
 1. figured out how to host the app on my github at https://mica5.github.io/Clarify.html
 
