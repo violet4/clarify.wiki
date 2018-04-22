@@ -13,6 +13,9 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-21 7:31 PM - 7:47 PM (16min)
+1. figured out how to host the app on my github at https://mica5.github.io/Clarify.html
+
 2018-04-21 6:51 PM - 7:31 PM (40min)
 1. make buttons go to different views so @bronsinb can implement the views
 
