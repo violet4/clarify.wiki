@@ -13,6 +13,9 @@ Week 2
 ======
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
+2018-04-21 6:51 PM - 7:31 PM (40min)
+1. make buttons go to different views so @bronsinb can implement the views
+
 2018-04-21 5:30 PM - 6:48 PM (78min)  
 meet with teammates on computer voice+screen sharing:  
 1. make design
