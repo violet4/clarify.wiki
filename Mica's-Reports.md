@@ -68,8 +68,8 @@ meet with teammates on computer voice+screen sharing:
 1. update report page
 
 Comments:  
-Total hours this week:  
-Total hours on project:  
+Total hours this week: 10.5  
+Total hours on project: 12.7
 
 Week 1  
 ======  
