@@ -14,6 +14,6 @@ April 20 5:00 - 7:00: Prepared for and participated in group meeting to discuss 
 
 Comments:
 
-Total hours this week: 2 hrs
+Total hours this week: 12 hrs
 
 Total hours on project: 2 hrs 
