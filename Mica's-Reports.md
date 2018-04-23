@@ -11,6 +11,9 @@ Developing using the Elm language plugin in IntelliJ, and the default built-in *
 
 Week 2
 ======
+Total hours this week: 10.5  
+Total hours on project: 12.7
+
 Current progress on elm introduction: https://guide.elm-lang.org/architecture/user_input/buttons.html
 
 2018-04-22 9:58 AM - 10:26 AM (28min)
@@ -67,12 +70,11 @@ meet with teammates on computer voice+screen sharing:
 1. commit/push code
 1. update report page
 
-Comments:  
-Total hours this week: 10.5  
-Total hours on project: 12.7
-
 Week 1  
 ======  
+Total hours this week: 2.2+  
+Total hours on project:  2.2+
+
 2018-04-15 5:10 PM - 6:21 PM
 1. install core and html packages
 1. set up project structure by recommendation of http://blog.jenkster.com/2016/04/how-i-structure-elm-apps.html
@@ -89,7 +91,3 @@ Week 1
 
 2018-04-06 ? - ? (20+ minutes)
 1. build conceptual designs of Clarify app
-
-Comments:  
-Total hours this week: 2.2+  
-Total hours on project:  2.2+
