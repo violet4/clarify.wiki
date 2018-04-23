@@ -4,7 +4,7 @@ Week 1
 4/14/2018 1:00-3:00: Learned about elm
 
 Comments: 
-Total hours this week: 120 hours
+Total hours this week: 2 hours and 30 minutes
 Total hours on project: 2 hours and 30 minutes
 
 Week 2
@@ -14,5 +14,5 @@ Week 2
 4/21/2018 5:30-6:30: Met with team to discuss who works on what and what the app will look like.
 
 Comments: 
-Total hours this week: 120 hours
-Total hours on project: 4 hours
+Total hours this week: 4 hours
+Total hours on project: 6 hours and 30 minutes
