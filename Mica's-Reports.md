@@ -9,6 +9,19 @@ Incomplete tasks (from project requirements page):
 
 Developing using the Elm language plugin in IntelliJ, and the default built-in **elm-reactor** command for rendering.
 
+Week 3
+======
+Total hours this week:  
+Total hours on project:
+
+2018-04-26 8:31 PM - 9:24 PM (53min)
+1. made design closer to design we made
+1. implemented basic "tasks" page
+1. ability to add tasks
+1. ability to add and delete life goals
+1. highlight the current tab by making the text red
+1. show the state on the page so it's easier to debug
+
 Week 2
 ======
 Total hours this week: 10.5  
