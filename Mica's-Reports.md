@@ -14,6 +14,11 @@ Week 3
 Total hours this week:  
 Total hours on project:
 
+2018-04-27 2:19 PM - 2:48 PM (29min)
+1. implement ability to select a life goal for a task (although it can't be saved to the task yet)
+1. add some default life goals to make it easier to debug
+1. improve code readability
+
 2018-04-26 8:31 PM - 9:24 PM (53min)
 1. made design closer to design we made
 1. implemented basic "tasks" page
