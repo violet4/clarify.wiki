@@ -14,6 +14,12 @@ Week 3
 Total hours this week:  
 Total hours on project:
 
+2018-04-27 2:48 PM - 6:06 PM (198min)
+1. add comments to make code more readable
+1. added estimated minutes to Task model
+1. attempt to make model update estimated minutes...
+1. read code in https://github.com/tastejs/todomvc/blob/gh-pages/examples/elm/Todo.elm regarding how to handle signals/messages of sub-pieces
+
 2018-04-27 2:19 PM - 2:48 PM (29min)
 1. implement ability to select a life goal for a task (although it can't be saved to the task yet)
 1. add some default life goals to make it easier to debug
