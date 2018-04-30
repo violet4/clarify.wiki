@@ -11,10 +11,24 @@ Total hours on project: 0
 
 Week 2
 ======
-4/20 4:30-7:00 Set up Elm and read up on examples. Group meeting to decide on design and clarify roles.
+4/20 4:30-7:00 (2.5 hours) - Set up Elm and read up on examples. Group meeting to decide on design and clarify roles.
 
 Comments:
 
 Total hours this week: 2.5
 
 Total hours on project: 2.5
+
+
+Week 3
+======
+4/26 8:30-9:30 (1 hour) - Started to learn how local storage works
+4/27 9:15-10:30 (1.25 hours) - Continue learning about local storage, start playing with examples
+4/28 12:30-1:00 (0.5 hours) - Start project implementation of local storage
+     7:30-10:00 (2.5 hours) - Continue working on local storage implementation)
+
+Comments:
+
+Total hours this week: 5.25
+
+Total hours on project: 7.75
