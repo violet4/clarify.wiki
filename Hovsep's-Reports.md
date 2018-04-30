@@ -28,7 +28,7 @@ Week 3
 
 4/28 12:30-1:00 (0.5 hours) - Start project implementation of local storage
 
-     7:30-10:00 (2.5 hours) - Continue working on local storage implementation)
+4/28 7:30-10:00 (2.5 hours) - Continue working on local storage implementation)
 
 Comments:
 
