@@ -2,12 +2,19 @@ Project requirements page (including report template): http://horstmann.com/sjsu
 
 Incomplete tasks (from project requirements page):
 * Put all documentation in the Github/BitBucket Wiki
-* Each team is prepared to give a brief progress on April 30, with every member present.
 * There is a build script that builds the program.
 * All code must build on my machine (and on every team member's machine).
-* Your final presentation is in your Git repo, in HTML. Use an HTML slide generator—not PowerPoint or Word. (can search google for something like "html slide deck". Professor Horstmann said he uses Slidy (https://www.w3.org/Talks/Tools/Slidy2))
 
-Developing using the Elm language plugin in IntelliJ, and the default built-in **elm-reactor** command for rendering.
+3 things he's looking for in project:
+* working project
+* what's interesting about the programming language? if too many interesting features, have to pick a few most interesting features. if necessary, can tweak project to show features off.
+* evidence of teamwork. show git repo.
+
+Presentation:
+* explain how to keep track of state in purely functional language/system
+* complete local data storage
+* get to and explain the interesting part of the language, including the background to understand it.
+* put code snippets in the slides. make sure everything is in the cloud so we can run it on Professor Horstmann's machine.
 
 Week 4
 ======
