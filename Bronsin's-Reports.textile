@@ -17,7 +17,7 @@ Comments:
 Total hours this week: 4 hours
 Total hours on project: 6 hours and 30 minutes
 
-Week 2
+Week 3
 
 4/25/2018 2:00-3:00: Worked on design using Adobe XD.
 4/28/2018 11:30-4:30: Worked on implementing the design on the project using ELM.
