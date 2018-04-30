@@ -14,6 +14,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-04-30 8:37 AM - 8:46 AM (9min)
+1. if there are no tasks for today, put a friendly message and a link to the task page
+
 2018-04-30 8:28 AM - 8:37 AM (9min)
 1. ability to show/hide debug/model information
 
