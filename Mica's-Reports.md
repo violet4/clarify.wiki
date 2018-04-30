@@ -14,6 +14,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-04-30 8:16 AM - 8:18 AM (2min)
+1. added ability to remove tasks from today
+
 2018-04-30 7:57 AM - 8:15 AM (18min)
 1. added ability to add tasks to today
 
