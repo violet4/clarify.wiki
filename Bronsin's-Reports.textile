@@ -19,8 +19,9 @@ Total hours on project: 6 hours and 30 minutes
 
 Week 2
 
-4/28/2018 11:30-4:30: Met with team to discuss who works on what and what the app will look like.
+4/25/2018 2:00-3:00: Worked on design using Adobe XD.
+4/28/2018 11:30-4:30: Worked on implementing the design on the project using ELM.
 
 Comments: 
-Total hours this week: 4 hours
-Total hours on project: 6 hours and 30 minutes
+Total hours this week: 6 hours
+Total hours on project: 12 hours and 30 minutes
