@@ -27,4 +27,5 @@ April 29 8:00pm - 11:00pm: Further familiarized myself with Elm and worked on "U
 Comments:
 
 Total hours this week: 4 hrs
+
 Total hours on project: 7 hrs
