@@ -15,6 +15,9 @@ Presentation:
 * complete local data storage
 * get to and explain the interesting part of the language, including the background to understand it.
 * put code snippets in the slides. make sure everything is in the cloud so we can run it on Professor Horstmann's machine.
+* intro elm architecture (add the signals graph)
+* FRP?
+* SLOW (regular human speed) walkthrough of the functionality of the app
 
 Week 4
 ======
