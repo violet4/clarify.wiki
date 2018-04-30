@@ -14,6 +14,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-04-30 8:28 AM - 8:37 AM (9min)
+1. ability to show/hide debug/model information
+
 2018-04-30 8:18 AM - 8:21 AM (3min)
 1. always make the "add/remove task from today" button allow to toggle (instead of only allowing to add from non-today view and remove from today view). convenience so user can remove tasks from today even if they're looking at the list of all tasks
 
