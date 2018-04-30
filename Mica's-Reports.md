@@ -14,6 +14,10 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-04-30 7:18 AM - 7:56 AM (38min)
+1. ability to create new tasks with description and estimated minutes set
+1. improved handling of new tasks by making newTaskRegister a whole task on the top-level model instead of individual messy fields inside of the top-level model
+
 2018-04-30 7:04 AM - 7:18 AM (13min)
 1. successfully implement ability to update tasks' estimated minutes
 
