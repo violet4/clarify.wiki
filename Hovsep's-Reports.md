@@ -23,8 +23,11 @@ Total hours on project: 2.5
 Week 3
 ======
 4/26 8:30-9:30 (1 hour) - Started to learn how local storage works
+
 4/27 9:15-10:30 (1.25 hours) - Continue learning about local storage, start playing with examples
+
 4/28 12:30-1:00 (0.5 hours) - Start project implementation of local storage
+
      7:30-10:00 (2.5 hours) - Continue working on local storage implementation)
 
 Comments:
