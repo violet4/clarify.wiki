@@ -14,6 +14,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-04-30 7:04 AM - 7:18 AM (13min)
+1. successfully implement ability to update tasks' estimated minutes
+
 Week 3
 ======
 Total hours this week: 4.67  
