@@ -35,3 +35,8 @@ Comments:
 Total hours this week: 5.25
 
 Total hours on project: 7.75
+
+
+Week 4
+=======
+4/30 7:30-10:15 (2.75 hours) - Worked on local storage and separating Msg from Model. Then tried putting the local storage into the program.
