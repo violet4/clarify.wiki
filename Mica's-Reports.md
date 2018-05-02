@@ -24,6 +24,11 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-01 3:19 PM - 5:08 PM (109min)
+1. fixed local browser store and made the project run-able again
+1. updated model to support a state again, but now in the form of a string (which is json-friendly)
+1. updated build file, index.html file (can no longer use super-easy elm-reactor for testing, now building is necessary to run it)
+
 2018-04-30 8:37 AM - 8:46 AM (9min)
 1. if there are no tasks for today, put a friendly message and a link to the task page
 
