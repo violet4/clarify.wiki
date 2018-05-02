@@ -24,6 +24,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-02 1:59 PM - 2:53 PM (54min)
+1. added user settings tab, and one setting that makes it possible for tasks to hide from the tasks page when adding them to the today page
+
 2018-05-01 5:08 PM - 6:07 PM (59min)
 1. fix the bug in the state so that it goes to the correct page (instead of jumping to the today view after every click)
 1. update build instructions on the README
