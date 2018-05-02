@@ -40,3 +40,7 @@ Total hours on project: 7.75
 Week 4
 =======
 4/30 7:30-10:15 (2.75 hours) - Worked on local storage and separating Msg from Model. Then tried putting the local storage into the program.
+
+5/1 10:30-11:45 (1.25 hours) - Debugging JavaScript-Elm communications
+
+5/1 5:00-5:30 (0.5 hours) - Debugging always going to today
