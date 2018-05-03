@@ -46,3 +46,5 @@ Week 4
 5/1 5:00-5:30 (0.5 hours) - Debugging always going to today
 
 5/2 8:15-11:00 (2.75 hours) - Created sorting for tasks. Fixed life goals not updating properly
+
+5/3 10:15-12:00 (2.75 hours) - Fixed bug causing life goals to not show/update properly
