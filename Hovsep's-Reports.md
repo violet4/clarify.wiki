@@ -44,3 +44,5 @@ Week 4
 5/1 10:30-11:45 (1.25 hours) - Debugging JavaScript-Elm communications
 
 5/1 5:00-5:30 (0.5 hours) - Debugging always going to today
+
+5/2 8:15-11:00 (2.75 hours) - Created sorting for tasks. Fixed life goals not updating properly
