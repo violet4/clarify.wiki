@@ -48,3 +48,5 @@ Week 4
 5/2 8:15-11:00 (2.75 hours) - Created sorting for tasks. Fixed life goals not updating properly
 
 5/3 10:15-12:00 (2.75 hours) - Fixed bug causing life goals to not show/update properly
+
+5/4 2:45-4:45 (2 hours) - Added min/max time estimations, moved debug option to settings, made tasks/life goal descriptions editable, small formatting changes
