@@ -24,6 +24,20 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-03 3:10 PM - 5:51 PM (161min)
+1. sort tasks in the view instead of in the model, so modified tasks get sorted instantly
+1. turn task list into html table with inputs on left and task text on right
+1. make app fit on the page (instead of running off to the right)
+1. made a model that can be updated as app changes, without requiring user intervention (so users don't have to know how to manually modify their model whenever the code changes)
+1. move main.js out of elm src directory
+1. move slides to its own directory (and move jquery out of elm src directory)
+1. move design files to their own directory
+1. make elm-package.json a symbolic link to package.json so there's only one file to modify
+
+2018-05-03 2:11 PM - 3:09 PM (58min)
+1. add summed time-to-completion time on "today" page
+1. update slides
+
 2018-05-02 1:59 PM - 2:53 PM (54min)
 1. added user settings tab, and one setting that makes it possible for tasks to hide from the tasks page when adding them to the today page
 
