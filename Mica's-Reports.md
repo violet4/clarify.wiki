@@ -24,6 +24,10 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-03 7:51 PM - 8:00 PM (9min)
+1. remove filter when changing pages
+1. add filters to today page
+
 2018-05-03 7:06 PM - 7:51 PM (45min)
 1. ability to filter tasks
 
