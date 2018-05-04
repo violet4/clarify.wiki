@@ -24,6 +24,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-03 7:06 PM - 7:51 PM (45min)
+1. ability to filter tasks
+
 2018-05-03 3:10 PM - 5:51 PM (161min)
 1. sort tasks in the view instead of in the model, so modified tasks get sorted instantly
 1. turn task list into html table with inputs on left and task text on right
