@@ -24,6 +24,9 @@ Week 4
 Total hours this week:  
 Total hours on project:
 
+2018-05-04 7:44 AM - 10:50 AM (186min)
+1. on Professor Horstmann's other elm student group (polling app), implement a feature where the chosen vote is un-checked after submitting the vote: https://github.com/MarkeyMarke/CS152ElmProject/pull/1
+
 2018-05-03 7:51 PM - 8:00 PM (9min)
 1. remove filter when changing pages
 1. add filters to today page
