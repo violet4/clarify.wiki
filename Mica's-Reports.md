@@ -21,8 +21,10 @@ Presentation:
 
 Week 4
 ======
-Total hours this week:  
-Total hours on project:
+Total hours this week: >13  
+Total hours on project: > 30.37
+
+**I stopped logging time because I kept making too many changes to spend time keeping track of them here. Check `git log` and the `recursive-tasks` branch.**
 
 2018-05-04 7:44 AM - 10:50 AM (186min)
 1. on Professor Horstmann's other elm student group (polling app), implement a feature where the chosen vote is un-checked after submitting the vote: https://github.com/MarkeyMarke/CS152ElmProject/pull/1
