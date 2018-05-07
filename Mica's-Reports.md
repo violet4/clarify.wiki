@@ -2,7 +2,6 @@ Project requirements page (including report template): http://horstmann.com/sjsu
 
 Incomplete tasks (from project requirements page):
 * Put all documentation in the Github/BitBucket Wiki
-* There is a build script that builds the program.
 * All code must build on my machine (and on every team member's machine).
 
 3 things he's looking for in project:
@@ -11,12 +10,8 @@ Incomplete tasks (from project requirements page):
 * evidence of teamwork. show git repo.
 
 Presentation:
-* explain how to keep track of state in purely functional language/system
-* complete local data storage
 * get to and explain the interesting part of the language, including the background to understand it.
 * put code snippets in the slides. make sure everything is in the cloud so we can run it on Professor Horstmann's machine.
-* intro elm architecture (add the signals graph)
-* FRP?
 * SLOW (regular human speed) walkthrough of the functionality of the app
 
 Week 4
@@ -24,7 +19,7 @@ Week 4
 Total hours this week: >13  
 Total hours on project: > 30.37
 
-**I stopped logging time because I kept making too many changes to spend time keeping track of them here. Check `git log` and the `recursive-tasks` branch.**
+**I stopped logging time after 30+ hours.**
 
 2018-05-04 7:44 AM - 10:50 AM (186min)
 1. on Professor Horstmann's other elm student group (polling app), implement a feature where the chosen vote is un-checked after submitting the vote: https://github.com/MarkeyMarke/CS152ElmProject/pull/1
