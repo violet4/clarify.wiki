@@ -50,3 +50,9 @@ Week 4
 5/3 10:15-12:00 (2.75 hours) - Fixed bug causing life goals to not show/update properly
 
 5/4 2:45-4:45 (2 hours) - Added min/max time estimations, moved debug option to settings, made tasks/life goal descriptions editable, small formatting changes
+
+Comments:
+
+Total hours this week: 12
+
+Total hours on project: 19.75
