@@ -40,8 +40,10 @@ May 6 4:00pm - 7:00pm: Continued to work on my assigned portion of the project
 
 May 6 9:00pm - 11:30pm: Continued to work on my assigned portion of the project
 
+May 6 1:00am - 2:00am: Continued to work on my assigned portion of the project
+
 Comments:
 
-Total hours this week: 15 hrs
+Total hours this week: 16 hrs
 
-Total hours on project: 22 hrs
+Total hours on project: 23 hrs
