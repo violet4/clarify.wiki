@@ -25,3 +25,15 @@ Week 3
 Comments: 
 Total hours this week: 6 hours
 Total hours on project: 12 hours and 30 minutes
+
+Week 4
+
+4/30/2018 4:00-5:00: Started working on saving state of task's life goal throughout the website.
+5/1/2018 3:00-6:00: Worked on and finished saving state of task's life goal throughout the website.
+5/2/2018 1:00-2:00: Cleaned code and added deleting to tasks.
+5/4/2018 2:00-6:00: Started and worked on theming view.
+5/5/2018 5:30-8:30: Worked more on theming and styling website.
+
+Comments: 
+Total hours this week: 12 hours
+Total hours on project: 24 hours and 30 minutes
