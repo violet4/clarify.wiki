@@ -56,3 +56,9 @@ Comments:
 Total hours this week: 12
 
 Total hours on project: 19.75
+
+Week 5
+======
+
+5/8 11:15-12:00 (0.75 hours) - Worked on slides
+5/8 5:00-5:30 (0.5 hours) - Worked on slides
