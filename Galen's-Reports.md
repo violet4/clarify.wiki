@@ -47,3 +47,19 @@ Comments:
 Total hours this week: 16 hrs
 
 Total hours on project: 23 hrs
+
+**Week 5**
+======
+May 7 1:00pm - 5:00pm: Worked on my assigned portion of the project
+
+May 7 9:00pm - 1:00am: Continued work on my assigned portion.
+
+May 8 3:30pm - 8:30pm: Continued work on my assigned portion.
+
+May 8 10:00pm - 12:00am: Continued to work my portion and worked on presentation slides.
+
+Comments:
+
+Total hours this week: 15 hrs
+
+Total hours on project: 38 hrs
